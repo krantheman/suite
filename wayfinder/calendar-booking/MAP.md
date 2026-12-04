@@ -76,3 +76,4 @@ their Google booking page.
 - [A booking page on another website](tickets/015-embed.md)
 - [An old slug that still leads to its page](tickets/016-old-slugs.md)
 - [The host's list of bookings](tickets/017-bookings-list.md)
+- [Bookable hours shown on the calendar grid](tickets/018-bookable-hours-on-the-grid.md)
